@@ -411,11 +411,11 @@ var ALL_EVENTS = [
     color: "orange",
     tags: ["Enrollment"],
     location: "2215 D St, Bellingham, WA",
-    description: "Open enrollment is here! Give your little one a joyful start with our play-based, arts-integrated preschool &amp; pre-K at <strong>2215 D St</strong>. Ages 2.5-6, flexible scheduling, and a warm creative community.",
+    description: "Now enrolling for 2026-2027! Give your little one a joyful start with our play-based, arts-integrated preschool &amp; pre-K at <strong>2215 D St</strong>. Ages 2.5-6, flexible scheduling, and a warm creative community.",
     buttonLabel: "Learn More & Enroll",
     link: "https://www.gabrielsartkids.com/ece.html",
     image: "https://www.gabrielsartkids.com/uploads/4/5/5/6/4556661/img-3719_orig.jpeg",
-    schedule: { type:"ongoing", expires:"2026-09-15" }
+    schedule: { type:"ongoing", expires:"2027-05-31" }
   },
 
   /* ============ 7) Now Enrolling: RWSAS  -  ongoing (color override) ============ */
@@ -428,11 +428,11 @@ var ALL_EVENTS = [
     color: "green",
     tags: ["Enrollment"],
     location: "1405 Dupont St, Bellingham, WA",
-    description: "Open enrollment is now! Discover Bellingham's WA State-approved K-6 arts-integrated elementary school at <strong>1405 Dupont St</strong>. Project-based learning, small classes, and a curriculum where creativity and academics grow together.",
+    description: "Now enrolling for 2026-2027! Discover Bellingham's WA State-approved K-6 arts-integrated elementary school at <strong>1405 Dupont St</strong>. Project-based learning, small classes, and a curriculum where creativity and academics grow together.",
     buttonLabel: "Learn More & Enroll",
     link: "https://www.robertwilliamsschool.com/",
     image: "https://www.gabrielsartkids.com/uploads/4/5/5/6/4556661/img-3729_orig.jpeg",
-    schedule: { type:"ongoing", expires:"2026-09-15" }
+    schedule: { type:"ongoing", expires:"2027-05-31" }
   },
 
   /* ============ 8) Now Enrolling: After-School  -  ongoing (color override) ============ */
@@ -445,11 +445,11 @@ var ALL_EVENTS = [
     color: "purple",
     tags: ["Enrollment"],
     location: "Gabriel's Art Kids, Bellingham, WA",
-    description: "Open enrollment is here! Visual arts, music, theater, and creative play for K-5th graders, with <strong>convenient van pick-up</strong> from Bellingham elementary schools.",
+    description: "Now enrolling for 2026-2027! Visual arts, music, theater, and creative play for K-5th graders, with <strong>convenient van pick-up</strong> from Bellingham elementary schools.",
     buttonLabel: "Learn More & Enroll",
     link: "https://www.gabrielsartkids.com/afterschool.html",
     image: "https://www.gabrielsartkids.com/uploads/4/5/5/6/4556661/img-3723_orig.jpeg",
-    schedule: { type:"ongoing", expires:"2026-09-15" }
+    schedule: { type:"ongoing", expires:"2027-05-31" }
   },
 
 
@@ -475,6 +475,64 @@ var ALL_EVENTS = [
     image: "https://www.gabrielsartkids.com/uploads/4/5/5/6/4556661/img-3820_orig.jpeg",
     dateLabel: "Register July 15 to August 31, 2026",
     schedule: { type:"ongoing", expires:"2026-08-31" }
+  },
+
+
+  /* ──────────────────────────────────────────────────────────────────────────
+     👋  START HERE  ·  always-on links (no dates, never expire)
+     Added Dec 2026 so the Instagram link page is never empty.
+     To take one down, delete its whole { ... } block.
+     ────────────────────────────────────────────────────────────────────────── */
+
+  {
+    id: "tour_the_school",
+    pages: ["GAK"],
+    title: "Tour the School",
+    category: "family",
+    color: "orange",
+    tags: ["Visit Us"],
+    location: "Gabriel's Art Kids, Bellingham, WA",
+    hook: "Come see our classrooms and meet the teachers",
+    description: "Tell us which program you're curious about and a program supervisor will contact you to schedule a personalized tour.",
+    buttonLabel: "Request a Tour",
+    link: "https://www.gabrielsartkids.com/tour-the-school.html",
+    image: "https://www.gabrielsartkids.com/uploads/4/5/5/6/4556661/img-3719_orig.jpeg",
+    dateLabel: "By appointment",
+    schedule: { type:"ongoing" }
+  },
+
+  {
+    id: "try_gak_friday",
+    pages: ["GAK"],
+    title: "Try GAK Friday",
+    category: "classes",
+    color: "purple",
+    tags: ["Visit Us"],
+    location: "Gabriel's Art Kids, Bellingham, WA",
+    hook: "A one-day trial of our after-school art program",
+    description: "Curious about our After School Art Program? Your K-5th grader can join us for a Friday afternoon of hands-on art, with no commitment. Fill out the form and we'll contact you to schedule the trial day.",
+    buttonLabel: "Reserve a Spot",
+    link: "https://www.gabrielsartkids.com/try-gak-friday.html",
+    image: "https://www.gabrielsartkids.com/uploads/4/5/5/6/4556661/img-3733_orig.jpeg",
+    dateLabel: "Fridays, by reservation",
+    schedule: { type:"ongoing" }
+  },
+
+  {
+    id: "private_music_lessons",
+    pages: ["GAK"],
+    title: "Private Music Lessons",
+    category: "classes",
+    color: "green",
+    tags: ["Music"],
+    location: "Bellingham, WA",
+    hook: "One-on-one lessons for all ages",
+    description: "One-on-one instrument and voice lessons, including piano, guitar, ukulele and flute. 30-minute sessions with flexible scheduling.",
+    buttonLabel: "Learn More",
+    link: "https://www.gabrielsartkids.com/private_music_lessons.html",
+    image: "https://www.gabrielsartkids.com/uploads/4/5/5/6/4556661/img-3730_orig.jpeg",
+    dateLabel: "Flexible scheduling",
+    schedule: { type:"ongoing" }
   },
 
 
